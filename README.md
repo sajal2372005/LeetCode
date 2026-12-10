@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2078-two-furthest-houses-with-different-colors](https://github.com/sajal2372005/LeetCode/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/sajal2372005/LeetCode/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/sajal2372005/LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2295-replace-elements-in-an-array](https://github.com/sajal2372005/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/sajal2372005/LeetCode/tree/master/2452-words-within-two-edits-of-dictionary) |
 | [2453-destroy-sequential-targets](https://github.com/sajal2372005/LeetCode/tree/master/2453-destroy-sequential-targets) |
 | [2460-apply-operations-to-an-array](https://github.com/sajal2372005/LeetCode/tree/master/2460-apply-operations-to-an-array) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1805-number-of-different-integers-in-a-string](https://github.com/sajal2372005/LeetCode/tree/master/1805-number-of-different-integers-in-a-string) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/sajal2372005/LeetCode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/sajal2372005/LeetCode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2295-replace-elements-in-an-array](https://github.com/sajal2372005/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2453-destroy-sequential-targets](https://github.com/sajal2372005/LeetCode/tree/master/2453-destroy-sequential-targets) |
 | [2540-minimum-common-value](https://github.com/sajal2372005/LeetCode/tree/master/2540-minimum-common-value) |
 | [2615-sum-of-distances](https://github.com/sajal2372005/LeetCode/tree/master/2615-sum-of-distances) |
@@ -226,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/sajal2372005/LeetCode/tree/master/1929-concatenation-of-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/sajal2372005/LeetCode/tree/master/2073-time-needed-to-buy-tickets) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/sajal2372005/LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2295-replace-elements-in-an-array](https://github.com/sajal2372005/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2460-apply-operations-to-an-array](https://github.com/sajal2372005/LeetCode/tree/master/2460-apply-operations-to-an-array) |
 | [2553-separate-the-digits-in-an-array](https://github.com/sajal2372005/LeetCode/tree/master/2553-separate-the-digits-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sajal2372005/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
