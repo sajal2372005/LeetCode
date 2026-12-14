@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2078-two-furthest-houses-with-different-colors](https://github.com/sajal2372005/LeetCode/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/sajal2372005/LeetCode/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/sajal2372005/LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2166-design-bitset](https://github.com/sajal2372005/LeetCode/tree/master/2166-design-bitset) |
 | [2295-replace-elements-in-an-array](https://github.com/sajal2372005/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/sajal2372005/LeetCode/tree/master/2452-words-within-two-edits-of-dictionary) |
 | [2453-destroy-sequential-targets](https://github.com/sajal2372005/LeetCode/tree/master/2453-destroy-sequential-targets) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1805-number-of-different-integers-in-a-string](https://github.com/sajal2372005/LeetCode/tree/master/1805-number-of-different-integers-in-a-string) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/sajal2372005/LeetCode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/sajal2372005/LeetCode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2166-design-bitset](https://github.com/sajal2372005/LeetCode/tree/master/2166-design-bitset) |
 | [2295-replace-elements-in-an-array](https://github.com/sajal2372005/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2453-destroy-sequential-targets](https://github.com/sajal2372005/LeetCode/tree/master/2453-destroy-sequential-targets) |
 | [2540-minimum-common-value](https://github.com/sajal2372005/LeetCode/tree/master/2540-minimum-common-value) |
@@ -207,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/sajal2372005/LeetCode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sajal2372005/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sajal2372005/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2166-design-bitset](https://github.com/sajal2372005/LeetCode/tree/master/2166-design-bitset) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/sajal2372005/LeetCode/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2315-count-asterisks](https://github.com/sajal2372005/LeetCode/tree/master/2315-count-asterisks) |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/sajal2372005/LeetCode/tree/master/2452-words-within-two-edits-of-dictionary) |
@@ -491,6 +494,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0622-design-circular-queue](https://github.com/sajal2372005/LeetCode/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/sajal2372005/LeetCode/tree/master/0641-design-circular-deque) |
 | [1352-product-of-the-last-k-numbers](https://github.com/sajal2372005/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
+| [2166-design-bitset](https://github.com/sajal2372005/LeetCode/tree/master/2166-design-bitset) |
 ## String Matching
 |  |
 | ------- |
