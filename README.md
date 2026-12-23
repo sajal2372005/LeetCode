@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/sajal2372005/LeetCode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/sajal2372005/LeetCode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2166-design-bitset](https://github.com/sajal2372005/LeetCode/tree/master/2166-design-bitset) |
+| [2262-total-appeal-of-a-string](https://github.com/sajal2372005/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/sajal2372005/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2453-destroy-sequential-targets](https://github.com/sajal2372005/LeetCode/tree/master/2453-destroy-sequential-targets) |
 | [2540-minimum-common-value](https://github.com/sajal2372005/LeetCode/tree/master/2540-minimum-common-value) |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sajal2372005/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sajal2372005/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2166-design-bitset](https://github.com/sajal2372005/LeetCode/tree/master/2166-design-bitset) |
+| [2262-total-appeal-of-a-string](https://github.com/sajal2372005/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/sajal2372005/LeetCode/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2315-count-asterisks](https://github.com/sajal2372005/LeetCode/tree/master/2315-count-asterisks) |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/sajal2372005/LeetCode/tree/master/2452-words-within-two-edits-of-dictionary) |
@@ -406,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sajal2372005/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/sajal2372005/LeetCode/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sajal2372005/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2262-total-appeal-of-a-string](https://github.com/sajal2372005/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/sajal2372005/LeetCode/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 ## Memoization
 |  |
