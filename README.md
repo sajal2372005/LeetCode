@@ -147,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/sajal2372005/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0231-power-of-two](https://github.com/sajal2372005/LeetCode/tree/master/0231-power-of-two) |
 | [0292-nim-game](https://github.com/sajal2372005/LeetCode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/sajal2372005/LeetCode/tree/master/0319-bulb-switcher) |
 | [0371-sum-of-two-integers](https://github.com/sajal2372005/LeetCode/tree/master/0371-sum-of-two-integers) |
 | [0509-fibonacci-number](https://github.com/sajal2372005/LeetCode/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sajal2372005/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -550,6 +551,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/sajal2372005/LeetCode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/sajal2372005/LeetCode/tree/master/0319-bulb-switcher) |
 ## Game Theory
 |  |
 | ------- |
